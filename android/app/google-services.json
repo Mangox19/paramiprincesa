@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "517752731140",
+    "project_id": "bebidas-70927",
+    "storage_bucket": "bebidas-70927.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517752731140:android:8159b87255248987702751",
+        "android_client_info": {
+          "package_name": "com.example.bebidas_ya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAv8Mzz8ncTvPfz0qc0xLXt1LgaLXARyb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
